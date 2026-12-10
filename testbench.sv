@@ -31,6 +31,7 @@ initial begin
     A = 8'd20;
     B = 8'd4;
     ALU_Sel = 4'b0000;
+    expected= 8'd
     #10;
 
     // Subtraction
